@@ -1,1 +1,1 @@
-This is a new porject.
+This is a new project.
